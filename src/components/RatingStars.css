@@ -1,0 +1,24 @@
+/* components/RatingStars.css */
+.rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.star {
+  color: #e0e0e0;
+  font-size: 18px;
+  transition: color 0.2s ease;
+}
+
+.star.filled {
+  color: #ffb400;
+  text-shadow: 0 0 2px rgba(255, 180, 0, 0.3);
+}
+
+.rating-value {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #777;
+  font-weight: 500;
+}
